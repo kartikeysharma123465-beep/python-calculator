@@ -1,2 +1,6 @@
-# python-calculator
-Calculator and unit converter built with Python
+Operations: +, -, *, /, %
+
+Conversions added:
+- km to miles
+- Celsius to Fahrenheit
+- kg to pounds
